@@ -1,2 +1,3 @@
 this file1 is from master branch
 this is line2 from master branch
+this line three is from b1
